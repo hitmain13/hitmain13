@@ -2,7 +2,7 @@
   
 # 👋 This account has moved!
   
-The original user has moved to GitHub.com/MatsuF12.
+The original user has moved to <a href="https://github.com/MatsuF12">GitHub.com/MatsuF12</a>.
   
 ### 🚀 Find me at my new GitHub profile
 
