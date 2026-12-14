@@ -1,9 +1,9 @@
-The original user has moved to GitHub.com/MatsuF12.<div align="center">
-
+<div align="center">
+  
 # 👋 This account has moved!
-
-This GitHub account is no longer active.
-
+  
+The original user has moved to GitHub.com/MatsuF12.
+  
 ### 🚀 Find me at my new GitHub profile
 
 <a href="https://github.com/MatsuF12">
